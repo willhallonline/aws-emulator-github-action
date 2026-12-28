@@ -19,7 +19,7 @@ jobs:
       matrix:
         emulator-version:
           - latest
-          - "1.0.322.1"
+          - "1.0.1421.1"
     steps:
       - uses: actions/checkout@v4
 

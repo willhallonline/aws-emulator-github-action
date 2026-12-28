@@ -2,6 +2,12 @@
 
 Notable changes to this project are documented here.
 
+## [Unreleased]
+
+### Changed
+
+- Update the pinned AWS Emulator smoke-test version to 1.0.1421.1.
+
 ## [1.0.3] - 2026-11-19
 
 ### Changed
